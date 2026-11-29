@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> I'm no longer using this image because I moved to [RakuOS](https://rakuos.org/). This repository will be archived on November 30th.
+> I'm no longer using this image because I moved to [RakuOS](https://rakuos.org/).
 
 # siderite
 
@@ -9,17 +9,8 @@ A ublue-os based image with [System76 cosmic desktop](https://github.com/pop-os/
 
 ## Usage
 
-> [!WARNING]
-> Use this image on your own risk. This image works for me and my usecase. It might not work for yours.
-
-I'm daily driving this image on my laptop and it works for me. If you want to try it yourself you can switch to this image by running:
-
-```bash
-sudo bootc switch ghcr.io/mit41/siderite:stable
-sudo systemctl reboot
-```
-
-You could also clone this repo and create an iso to install on your system.
+> [!IMPORTANT]
+> This image is no longer maintained. I'm leaving the repo up as a reference.
 
 ## Detailed Guides
 
